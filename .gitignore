@@ -1,0 +1,38 @@
+# Ambiente virtual
+.venv/
+venv/
+ENV/
+env/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.swp
+*.swo
+
+# Configurações do sistema
+.DS_Store
+Thumbs.db
+
+# Django
+*.log
+*.pot
+*.py[cod]
+__pycache__/
+db.sqlite3
+media/
+staticfiles/
+
+# Configurações locais
+*.env
+.local_settings.py
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Outros arquivos temporários
+*.bak
+*.tmp
+*.temp

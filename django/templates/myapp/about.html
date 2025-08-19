@@ -1,0 +1,34 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Django</title>
+
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/about.css' %}" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="{% url 'home' %}">home</a><a href="{% url 'about' %}">about</a
+      ><a href="{% url 'contact' %}">contact</a>
+    </header>
+    <h1>Sobre</h1>
+    <p>
+      Somos uma equipe dedicada a oferecer soluções de qualidade e experiências
+      únicas. Nosso objetivo é atender às suas necessidades com
+      profissionalismo, criatividade e atenção aos detalhes. Acreditamos em
+      transparência, inovação e na construção de relacionamentos duradouros com
+      nossos clientes. Conheça nosso trabalho e venha fazer parte da nossa
+      história!
+    </p>
+  </body>
+</html>
